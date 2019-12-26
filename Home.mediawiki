@@ -19,7 +19,7 @@ __TOC__
 
 == Journal Entries ==
 
-* [[Journal Entry 1|ExampleStudent_SampleJournalEntry]] - Exploring Cytoscape
+* [[ExampleStudent_SampleJournalEntry|Journal Entry 1]] - Exploring Cytoscape
 
 == Insights ==
 
