@@ -20,7 +20,7 @@ __TOC__
 == Journal Entries ==
 
 * [[ExampleStudent_SampleJournalEntry|Journal Entry 1]] - Exploring Cytoscape
-* [[Gene Onotolgy - example| Gene Ontology]] - example annotation source
+* [[Gene-Ontology---example-annotation-resource| Gene Ontology]] - example annotation source
 
 == Insights ==
 
